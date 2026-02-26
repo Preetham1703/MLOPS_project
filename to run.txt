@@ -1,0 +1,6 @@
+to run
+
+cmd to first-mlops-project
+.mlops\Scripts\activate
+kubectl port-forward svc/diabetes-api-service 8000:80 (1sttab)
+ngrok http 8000 (2nd tab)
